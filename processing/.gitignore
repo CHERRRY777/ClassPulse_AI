@@ -1,0 +1,20 @@
+@"
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+
+uploads/
+processed/
+
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wav
+*.mp3
+
+.DS_Store
+"@ | Set-Content .gitignore

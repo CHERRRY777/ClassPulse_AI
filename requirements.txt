@@ -1,0 +1,6 @@
+streamlit
+numpy
+opencv-python
+requests
+Pillow
+faster-whisper
